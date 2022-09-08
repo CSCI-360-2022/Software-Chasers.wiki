@@ -24,18 +24,18 @@ confirmation of purchase
 * [Use Cases](#)
 * [Installing Event Chaser](#)
 
-##Supplemental Specifications
-*Introduction
-*Assumption and Dependencies
-*Usability
-*Reliability
-*Performance
-*Supportability
-*Design constraints
-*Security
-*Online User Documentation and Help System Requirements
-*Interfaces
-*Applicable Standards
+## Supplemental Specifications
+* Introduction
+* Assumption and Dependencies
+* Usability
+* Reliability
+* Performance
+* Supportability
+* Design constraints
+* Security
+* Online User Documentation and Help System Requirements
+* Interfaces
+* Applicable Standards
 
 
 
