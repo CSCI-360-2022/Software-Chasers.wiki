@@ -19,6 +19,7 @@ confirmation of purchase
 
 ## Additional Resources
 * [Flowchart](#)
+* [Domain Model](#)
 * [Vision](#)
 * [Use Cases](#)
 * [Installing Event Chaser](#)
