@@ -27,7 +27,7 @@ The general vision for this project is providing a user with a simple yet practi
 | **Scope**                               | A user wishing to see specific event tickets.                               |
 | **Level**                               | User-goal - the ability to search for a event                                   |
 | **Primary Actor**                       | A user wishing to search for an event.                                            |
-| **Stakeholders and Interests**          | A person wishing search for specific events in the system.                       |
+| **Stakeholders and Interests**          | A person wishing to search for specific events in the system.                       |
 | **Preconditions**                       | Access to a keyboard.                                                    |
 | **Success Guarantee**                   | The user types in an event that is in the database.                     |
 | **Main Success Scenario**               | A user with a keyboard clicks the search box and searches for an event in the system.               |
