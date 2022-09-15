@@ -19,8 +19,7 @@ The general vision for this project is providing a user with a simple yet practi
 | **Main Success Scenario**               | A user must be logged in, navigate to purchase, and use a valid credit card.                |
 | **Extensions**                          | If a user isn't logged in, the system requests for them to log in. If the credit card is invalid, the request to purchase is denied.                            |
 | **Special Requirements**                | None|
-| **Technology and Data Variations List** | **Credit Card Number**: A string of 13-19 numeric chars. Depending on credit card type, additional information may need to be captured from user (dates, name on card, cvv code, zip code, etc) Credit Card information is entered via a form on the purchase page |
-|                                         | **Email**: upon successfull completion, the system will send a digital reciept to the email address stored on a user's profile |
+| **Technology and Data Variations List** | **Credit Card Number**: A string of 13-19 numeric chars. Depending on credit card type, additional information may need to be captured from user (dates, name on card, cvv code, zip code, etc) Credit Card information is entered via a form on the purchase page <br> **Email**: upon successfull completion, the system will send a digital reciept to the email address stored on a user's profile |
 | **Frequency of Occurrence**             | Every instance that a user finds a ticket they wish to purchase.                |
 | **Miscellaneous**                       | A decision needs to be made on whether or not a user should be able to purchase multiple tickets at once and research needs to be done to decide on whether or not the credit card information saves (with approval)|
 
