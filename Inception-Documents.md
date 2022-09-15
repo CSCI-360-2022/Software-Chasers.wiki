@@ -36,5 +36,20 @@ The general vision for this project is providing a user with a simple yet practi
 | **Technology and Data Variations List** | A database will be used to store the names of the events. |
 | **Frequency of Occurrence**             | Every instance that a user wishes to search for an event.              |
 | **Miscellaneous**                       | Research needs to be done on whether or not the system should suggest the user a different event based on their previous searches.                                                                 |
-## Supplemental Specifications
+## Supplementary Specifications
+Support for the event ticket purchasing system will include support on web-based browsers. No support will be added for mobile phones such as iOS and Android outside of the browser.
+
+No requirements for licensing is needed as this system will not be made available to the general public.
+
+Reports on this system may be made to allow the CFO (Professor Hardie) to be kept up to date on the project progress.
+
+Documentation on the system for both users and future programmers will be provided.
 ## Glossary
+Event search - when a user searches for a particular event in the database by interacting with the front end search bar.
+
+Event ticket purchase - when a user purchases a ticket for an event they found.
+
+Log in - allows the user to verify their information with the database.
+
+Receipt - a confirmation of purchase given to the user.
+
