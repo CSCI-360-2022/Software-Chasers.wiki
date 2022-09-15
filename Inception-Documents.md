@@ -26,33 +26,36 @@ The general vision for this project is providing a user with a simple yet practi
 
 | **Use Case Section**                    | **Comment**                                                                     |
 |-----------------------------------------|---------------------------------------------------------------------------------|
-| **Use Case Name**                       | Searching for a Ticket                                                           |
-| **Scope**                               | A user wishing to see specific event tickets.                               |
-| **Level**                               | User-goal - the ability to search for a event                                   |
-| **Primary Actor**                       | A user wishing to search for an event.                                            |
-| **Stakeholders and Interests**          | A person wishing to search for specific events in the system.                       |
-| **Preconditions**                       | Access to a keyboard.                                                    |
-| **Success Guarantee**                   | The user types in an event that is in the database.                     |
-| **Main Success Scenario**               | A user with a keyboard clicks the search box and searches for an event in the system.               |
-| **Extensions**                          | Text given to the user on screen saying "Event Not Found" when an event they search for isn't in the database.                        |
+| **Use Case Name**                       | Searching for a Ticket |
+| **Scope**                               | Ticket Website. |
+| **Level**                               | User-goal - the ability to search for a event |
+| **Primary Actor**                       | A user wishing to search for an event. |
+| **Stakeholders and Interests**          | User: A person wishing to search for specific events in the system. |
+| **Preconditions**                       | A user must be able to connect to the website and type in the search box|
+| **Success Guarantee**                   | The user's query is a reasonable size (eg: < 4kb of text) |
+| **Main Success Scenario**               | A user types in a search box on the website and submits their query for eventsin the system database. |
+| **Extensions**                          | Text given to the user on screen saying "No results" when a query does not yield any events | 
 | **Special Requirements**                | When a user inputs a search, the input received must be confirmed with the database on whether or not the data is a valid search.                               |
 | **Technology and Data Variations List** | A database will be used to store the names of the events. |
 | **Frequency of Occurrence**             | Every instance that a user wishes to search for an event.              |
 | **Miscellaneous**                       | Research needs to be done on whether or not the system should suggest the user a different event based on their previous searches.                                                                 |
+
 ## Supplementary Specifications
-Support for the event ticket purchasing system will include support on web-based browsers. No support will be added for mobile phones such as iOS and Android outside of the browser.
+* Support for the event ticket purchasing system will include support on web-based browsers. No support will be added for mobile phones such as iOS and Android outside of the browser.
 
-No requirements for licensing is needed as this system will not be made available to the general public.
+* No requirements for licensing is needed as this system will not be made available to the general public.
 
-Reports on this system may be made to allow the CFO (Professor Hardie) to be kept up to date on the project progress.
+* Becuase this program is not meant to be availible to the general public, care should be taken to avoid using GPL and AGPl liscenced libraries.
 
-Documentation on the system for both users and future programmers will be provided.
+* Reports on this system may be made to allow the CFO (Professor Hardie) to be kept up to date on the project progress.
+
+* Documentation on the system for both users and future programmers should be provided.
 ## Glossary
-Event search - when a user searches for a particular event in the database by interacting with the front end search bar.
+* Event search - when a user searches for a particular event in the database by interacting with the front end search bar.
 
-Event ticket purchase - when a user purchases a ticket for an event they found.
+* Event ticket purchase - when a user purchases a ticket for an event they found.
 
-Log in - allows the user to verify their information with the database.
+* Log in - allows the user to verify their information with the database.
 
-Receipt - a confirmation of purchase given to the user.
+* Receipt - a confirmation of purchase given to the user.
 
