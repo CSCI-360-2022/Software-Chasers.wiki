@@ -18,11 +18,11 @@ update cart
 confirmation of purchase
 
 ## Additional Resources
-* [Flowchart](#)
-* [Domain Model](#)
-* [Vision](#)
-* [Use Cases](#)
-* [Installing Event Chaser](#)
+* ~~[Flowchart](#)~~
+* [Domain Model](https://github.com/CSCI-360-2022/Software-Chasers/wiki/Inception-Documents#domain-model)
+* [Vision](https://github.com/CSCI-360-2022/Software-Chasers/wiki/Inception-Documents#vision)
+* [Use Cases](https://github.com/CSCI-360-2022/Software-Chasers/wiki/Inception-Documents#brief-use-case)
+* ~~[Installing Event Chaser](#)~~
 
 ## Supplemental Specifications
 * Introduction
