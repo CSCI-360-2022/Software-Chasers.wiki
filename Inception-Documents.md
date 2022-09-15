@@ -6,7 +6,7 @@
 |-----------------------------------------|---------------------------------------------------------------------------------|
 | **Use Case Name**                       | Purchasing A Ticket                                                             |
 | **Scope**                               | A logged-in user purchase a ticket on the system.                               |
-| **Level**                               | User-goal (the ability to purchase a tickket)                                   |
+| **Level**                               | User-goal - the ability to purchase a ticket.                                  |
 | **Primary Actor**                       | A user wishing to purchase a ticket.                                            |
 | **Stakeholders and Interests**          | A person wishing to purchase a ticket from the system.                          |
 | **Preconditions**                       | The user must be logged-in.                                                     |
