@@ -18,22 +18,22 @@
 | **Special Requirements**                | A purchase event sends a request to verify a purchase within the system.                              |
 | **Technology and Data Variations List** | A user inputs the click of a button to verify they wish to purchase. Data includes credit card information (dates, credit card numbers, names, and cvv code). |
 | **Frequency of Occurrence**             | Every instance that a user finds a ticket they wish to purchase.                |
-| **Miscellaneous**                       | Whether or not a user should be able to purchase multiple tickets at once and research needs to be done to decide on whether or not the credit card information saves (with approval).                                                               |
+| **Miscellaneous**                       | A decision needs to be made on whether or not a user should be able to purchase multiple tickets at once and research needs to be done to decide on whether or not the credit card information saves (with approval).                                                               |
 
 | **Use Case Section**                    | **Comment**                                                                     |
 |-----------------------------------------|---------------------------------------------------------------------------------|
 | **Use Case Name**                       | Searching for a Ticket                                                           |
-| **Scope**                               | A logged-in user purchase a ticket on the system.                               |
-| **Level**                               | User-goal (the ability to purchase a ticket)                                   |
-| **Primary Actor**                       | A user wishing to purchase a ticket.                                            |
-| **Stakeholders and Interests**          | A person wishing to purchase a ticket from the system.                          |
-| **Preconditions**                       | The user must be logged-in.                                                     |
-| **Success Guarantee**                   | The user must be logged in and use a valid credit card.                         |
-| **Main Success Scenario**               | **A typical, unconditional happy path scenario of success????**                 |
-| **Extensions**                          | **Alternate scenarios of success or failure?????**                              |
-| **Special Requirements**                | **Related non-functional requirements?????**                                    |
-| **Technology and Data Variations List** | **Varying I/O methods and data formats (perhaps credit card information)?????** |
-| **Frequency of Occurrence**             | Every instance that a user finds a ticket they wish to purchase.                |
-| **Miscellaneous**                       | **Open Issues**                                                                 |
+| **Scope**                               | A user wishing to see specific event tickets.                               |
+| **Level**                               | User-goal - the ability to search for a event                                   |
+| **Primary Actor**                       | A user wishing to search for an event.                                            |
+| **Stakeholders and Interests**          | A person wishing search for specific events in the system.                       |
+| **Preconditions**                       | Access to a keyboard.                                                    |
+| **Success Guarantee**                   | The user types in an event that is in the database.                     |
+| **Main Success Scenario**               | A user with a keyboard clicks the search box and searches for an event in the system.               |
+| **Extensions**                          | Text given to the user on screen saying "Event Not Found" when an event they search for isn't in the database.                        |
+| **Special Requirements**                | When a user inputs a search, the input received must be confirmed with the database on whether or not the data is a valid search.                               |
+| **Technology and Data Variations List** | A database will be used to store the names of the events. |
+| **Frequency of Occurrence**             | Every instance that a user wishes to search for an event.              |
+| **Miscellaneous**                       | Research needs to be done on whether or not the system should suggest the user a different event based on their previous searches.                                                                 |
 ## Supplemental Specifications
 ## Glossary
