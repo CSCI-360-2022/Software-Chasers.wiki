@@ -11,9 +11,7 @@ The general vision for this project is providing a user with a simple yet practi
 | **Scope**                               | Ticket Purchasing Website |
 | **Level**                               | User-goal - the ability to purchase a ticket. |
 | **Primary Actor**                       | A user wishing to purchase a ticket. |
-| **Stakeholders and Interests**          | **User**: Primary actor who wishes to purchase a ticket
-|                                         | **Payment Processor**: supporting actor who verifies card information. needs to know credit card number and amount to charge for each purchase
-|                                         | **Event Host**: Offstage actor responsible for orgnaizing event. Should have a list of users who are attending |
+| **Stakeholders and Interests**          | **User**: Primary actor who wishes to purchase a ticket<br>**Payment Processor**: supporting actor who verifies card information. needs to know credit card number and amount to charge for each purchase<br>**Event Host**: Offstage actor responsible for orgnaizing event. Should have a list of users who are attending |
 | **Preconditions**                       | A user must be logged-in and have a valid credit card |
 | **Success Guarantee**                   | If an event has dedicated seats or a maximum capacity, the sale is marked so that the system does not sell the same seat twice or sell too many tickets. An email reciept is sent to the user confirming their purchase |
 | **Main Success Scenario**               | A user must be logged in, navigate to purchase, and use a valid credit card.                |
