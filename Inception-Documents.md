@@ -3,7 +3,7 @@ The general vision for this project is providing a user with a simple yet practi
 ## Domain model
 [domainModel360.pdf](https://github.com/CSCI-360-2022/Software-Chasers/files/9531151/domainModel360.pdf)
 
-![Domain Model](https://i.imgur.com/mnafWoH.jpg)
+![Domain Model](/home/anabelle/Documents/classes/CSCI 360/wiki/assets/domainModel.pgn)
 ## Fully Dressed Use Cases
 | **Use Case Section**                    | **Comment**                                                                     |
 |-----------------------------------------|---------------------------------------------------------------------------------|
@@ -53,6 +53,7 @@ The general vision for this project is providing a user with a simple yet practi
 * Event ticket purchase - when a user purchases a ticket for an event they found.
 
 * Log in - allows the user to verify their information with the database.
+
 
 * Receipt - a confirmation of purchase given to the user.
 
