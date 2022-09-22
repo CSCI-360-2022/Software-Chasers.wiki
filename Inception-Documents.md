@@ -3,7 +3,7 @@ The general vision for this project is providing a user with a simple yet practi
 ## Domain model
 [domainModel360.pdf](https://github.com/CSCI-360-2022/Software-Chasers/files/9531151/domainModel360.pdf)
 
-![Domain Model](/home/anabelle/Documents/classes/CSCI 360/wiki/assets/domainModel.pgn)
+![Domain Model](/home/anabelle/Documents/classes/CSCI 360/wiki/assets/domainModel.png)
 ## Fully Dressed Use Cases
 | **Use Case Section**                    | **Comment**                                                                     |
 |-----------------------------------------|---------------------------------------------------------------------------------|
