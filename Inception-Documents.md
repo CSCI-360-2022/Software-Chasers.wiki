@@ -42,7 +42,7 @@ The general vision for this project is providing a user with a simple yet practi
 
 * No requirements for licensing is needed as this system will not be made available to the general public.
 
-* Because this program is not meant to be available to the general public, care should be taken to avoid using GPL and AGPl licensed libraries.
+* Because this program is not meant to be available to the general public, care should be taken to avoid using GPL and AGPL licensed libraries.
 
 * Reports on this system may be made to allow the CFO (Professor Hardie) to be kept up to date on the project progress.
 
