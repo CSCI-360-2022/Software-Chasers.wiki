@@ -2,8 +2,7 @@
 The general vision for this project is providing a user with a simple yet practical event ticket purchasing system. The user will have the ability to purchase tickets and search for tickets that are within the database.
 ## Domain model
 [domainModel360.pdf](https://github.com/CSCI-360-2022/Software-Chasers/files/9531151/domainModel360.pdf)
-
-![Domain Model](/home/anabelle/Documents/classes/CSCI 360/wiki/assets/domainModel.png)
+![Domain Model](https://raw.githubusercontent.com/wiki/CSCI-360-2022/Software-Chasers/assets/domainModel.png)
 ## Fully Dressed Use Cases
 | **Use Case Section**                    | **Comment**                                                                     |
 |-----------------------------------------|---------------------------------------------------------------------------------|
