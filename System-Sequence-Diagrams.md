@@ -5,4 +5,4 @@
 ![](https://raw.githubusercontent.com/wiki/CSCI-360-2022/Software-Chasers/assets/ssd-search-ticket.png)
 
 ##TP D2 SSD Revised
-![](https://files.slack.com/files-pri/T03UKNGQ686-F043L66B4TE/image.png)
+![](https://i.imgur.com/xrsq783.png)
