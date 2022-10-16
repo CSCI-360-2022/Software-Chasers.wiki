@@ -32,3 +32,10 @@
 | Preconditions: 	| * Buyer must be logged in. <br>* Buyer must have purchased a ticket.|
 | Postconditions:	| - ticket.information was sent to the email of the buyer.	|
 
+## Contract CO5: verifyPurchase()
+| Name                  | Details                                                       |
+|-----------------------|---------------------------------------------------------------
+| Operation: 		| generateReceipt(userID: integer)					|
+| Cross References:	| Misuse Case: Declined card				|
+| Preconditions: 	| * Buyer must be logged in.<br>* Buyer must attempt to purchase a ticket.<br>* The card was declined when making a purchase.	|
+| Postconditions:	| - user.verifyPurchase() was called.<br>- ticket.validTicket was updated if needed.|
