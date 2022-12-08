@@ -1,6 +1,8 @@
 
 </div></b><meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-31cc023a-7fff-f378-9c74-4aa3cefa039a"><div dir="ltr" style="margin-left:0pt;" align="left">
 
+Abuse Case 1: Purchasing ticket with no money on card.
+
 Use Case Section | Comment
 -- | --
 Use Case Name | Purchasing ticket with no money on card
@@ -18,6 +20,8 @@ Frequency of Occurrence | Everytime a purchase needs to be made.
 </div></b>
 
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-d38837c1-7fff-54b7-ec76-818a77ff481f"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Misuse Case 1: Spam buying tickets. 
 
 Use Case Section | Comment
 -- | --
