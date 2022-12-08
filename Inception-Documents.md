@@ -1,7 +1,7 @@
 ## Vision
 The general vision for this project is providing a user with a simple yet practical event ticket purchasing system. The user will have the ability to purchase tickets and search for tickets that are within the database.
 ## Domain model
-![DomainModel drawio](https://user-images.githubusercontent.com/77403245/206558533-39348e54-516d-435f-bd54-eba33c1981a6.png)
+![DomainModel drawio (1)](https://user-images.githubusercontent.com/77403245/206558779-9ddba0e4-a646-43ae-bfe1-25a3a22672ab.png)
 ## Use Cases
 
 ### Purchasing a Ticket - UC1
