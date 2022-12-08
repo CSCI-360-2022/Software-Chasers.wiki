@@ -1,5 +1,6 @@
 ## Vision
-The general vision for this project is providing a user with a simple yet practical event ticket purchasing system. The user will have the ability to purchase tickets and search for tickets that are within the database.
+The general vision for this project is to provide a user with a simple yet practical event ticket purchasing system. The user will have the ability to purchase tickets and search for tickets that are within the database. There will also be a confirmation of purchases with tickets in form of a receipt, which afterward will decrement the event amount.
+
 ## Domain model
 ![DomainModel drawio (1)](https://user-images.githubusercontent.com/77403245/206558779-9ddba0e4-a646-43ae-bfe1-25a3a22672ab.png)
 ## Use Cases
