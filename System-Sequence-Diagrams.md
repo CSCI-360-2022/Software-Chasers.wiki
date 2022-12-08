@@ -1,5 +1,7 @@
 # System Sequence Diagram
+
 Purchase:
+
 ![UseCase1(purchase) drawio](https://user-images.githubusercontent.com/77403245/206556313-7296304e-38a7-413c-86e0-a82cb2563028.png)
 
 Search:
